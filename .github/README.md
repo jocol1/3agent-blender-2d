@@ -2,6 +2,12 @@
 
 Quy trình làm phim hoạt hình 2D lồng tiếng Việt bằng Blender (Grease Pencil) và mã đã dùng để làm Tập 1 "Người thổi sáo" (khoảng 15 phút, 1080p).
 
+## Ví dụ: Tập 1 "Người thổi sáo"
+
+[![Ảnh bìa Tập 1](../02-San-xuat/Ba-tho-san/Tap-001/09-Thanh-pham/Tap-01-anh-bia.jpg)](https://github.com/jocol1/3agent-blender-2d/releases/tag/tap-1)
+
+[Tải phim trong Release Tập 1](https://github.com/jocol1/3agent-blender-2d/releases/tag/tap-1): bản thường 15 phút 18 giây, bản 1.25x 12 phút 14 giây. Cả hai còn lời dẫn truyện.
+
 **Bắt đầu ở đây:** [Quy trình từng bước](../03-Quy-trinh-lam-phim/QUY-TRINH-BLENDER-2D.md)
 
 ## Trong repo

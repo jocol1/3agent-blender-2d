@@ -1,0 +1,1584 @@
+{
+ "C01-01": {
+  "vai": "DAN",
+  "ban": "C01-01_DAN_1.wav",
+  "diem": 0.913,
+  "giay": 5.02,
+  "loi": "Ngày xửa ngày xưa, ở một vương quốc đầy rồng, đầy phép thuật, và đầy hóa đơn chưa trả…"
+ },
+ "C01-02": {
+  "vai": "DAN",
+  "ban": "C01-02_DAN_1.wav",
+  "diem": 1.0,
+  "giay": 4.04,
+  "loi": "Có ba kẻ thất nghiệp tình cờ gặp nhau, rồi rủ nhau làm thợ săn tiền thưởng."
+ },
+ "C01-03": {
+  "vai": "DAN",
+  "ban": "C01-03_DAN_1.wav",
+  "diem": 1.0,
+  "giay": 4.02,
+  "loi": "Đây là Spin. Cậu tự phong mình là thủ lĩnh thiên tài. Chưa ai bỏ phiếu cả."
+ },
+ "C01-04": {
+  "vai": "DAN",
+  "ban": "C01-04_DAN_1.wav",
+  "diem": 0.867,
+  "giay": 4.14,
+  "loi": "Đây là Smash. Khỏe như mười con bò. Và ăn… cũng bằng mười con bò."
+ },
+ "C01-05": {
+  "vai": "DAN",
+  "ban": "C01-05_DAN_1.wav",
+  "diem": 1.0,
+  "giay": 5.06,
+  "loi": "Còn đây là Mochi. Người duy nhất tỉnh táo trong nhóm. Nên cũng là người duy nhất hay nổi điên."
+ },
+ "C01-06": {
+  "vai": "CC",
+  "ban": "C01-06_CC_1.wav",
+  "diem": 0.976,
+  "giay": 5.13,
+  "loi": "Anh em bình tĩnh! Thủ lĩnh thiên tài đã tính xong rồi. Chúng ta còn đúng… hai đồng xu!"
+ },
+ "C01-07": {
+  "vai": "MC",
+  "ban": "C01-07_MC_1.wav",
+  "diem": 1.0,
+  "giay": 1.87,
+  "loi": "Một trong hai đồng là cái cúc áo!"
+ },
+ "C01-08": {
+  "vai": "VB",
+  "ban": "C01-08_VB_1.wav",
+  "diem": 1.0,
+  "giay": 0.72,
+  "loi": "Ăn được không?"
+ },
+ "C01-09": {
+  "vai": "CC",
+  "ban": "C01-09_CC_1.wav",
+  "diem": 1.0,
+  "giay": 0.55,
+  "loi": "Không!"
+ },
+ "C01-10": {
+  "vai": "MC",
+  "ban": "C01-10_MC_2.wav",
+  "diem": 1.0,
+  "giay": 0.4,
+  "loi": "Không!"
+ },
+ "C01-11": {
+  "vai": "VB",
+  "ban": "C01-11_VB_1.wav",
+  "diem": 0.879,
+  "giay": 3.05,
+  "loi": "Hôm qua ăn súp cà rốt. Hôm nay ăn súp… nước lã."
+ },
+ "C01-12": {
+  "vai": "CHU",
+  "ban": "C01-12_CHU_1.wav",
+  "diem": 1.0,
+  "giay": 4.14,
+  "loi": "Ba tháng tiền nhà! Chiều nay không trả thì ra đường mà ngủ!"
+ },
+ "C01-13": {
+  "vai": "CC",
+  "ban": "C01-13_CC_1.wav",
+  "diem": 0.955,
+  "giay": 1.92,
+  "loi": "Dạ vâng ạ! Thủ lĩnh… đang họp ạ!"
+ },
+ "C01-14": {
+  "vai": "MC",
+  "ban": "C01-14_MC_1.wav",
+  "diem": 0.917,
+  "giay": 3.34,
+  "loi": "Họp cái gì! Cậu nướng hết tiền vào cái cánh quạt trên mũ còn gì!"
+ },
+ "C01-15": {
+  "vai": "CC",
+  "ban": "C01-15_CC_1.wav",
+  "diem": 0.968,
+  "giay": 1.64,
+  "loi": "Đấy là… đầu tư! Xem này!"
+ },
+ "C01-16": {
+  "vai": "MC",
+  "ban": "C01-16_MC_1.wav",
+  "diem": 0.926,
+  "giay": 2.36,
+  "loi": "Ưm… ưm… cái gì dán vào mặt tôi thế này?"
+ },
+ "C01-17": {
+  "vai": "MC",
+  "ban": "C01-17_MC_1.wav",
+  "diem": 0.917,
+  "giay": 3.49,
+  "loi": "Tìm trẻ lạc. Làng Cối Xay. Ai tìm được, thưởng… ba trăm đồng vàng!"
+ },
+ "C01-18": {
+  "vai": "VB",
+  "ban": "C01-18_VB_1.wav",
+  "diem": 1.0,
+  "giay": 2.55,
+  "loi": "Ba trăm đồng vàng… thì được bao nhiêu cái đùi gà?"
+ },
+ "C01-19": {
+  "vai": "MC",
+  "ban": "C01-19_MC_1.wav",
+  "diem": 1.0,
+  "giay": 2.84,
+  "loi": "Đủ cho cả nhóm sống sung túc ba tháng. Kể cả cậu."
+ },
+ "C01-20": {
+  "vai": "CC",
+  "ban": "C01-20_CC_1.wav",
+  "diem": 1.0,
+  "giay": 3.97,
+  "loi": "Tìm một đứa bé thôi mà. Quá đơn giản! Nhiệm vụ này, thủ lĩnh thiên tài nhận!"
+ },
+ "C01-21": {
+  "vai": "DAN",
+  "ban": "C01-21_DAN_1.wav",
+  "diem": 1.0,
+  "giay": 3.75,
+  "loi": "Quá đơn giản. Các bạn nhớ câu này nhé. Lát nữa ta sẽ cần đến nó."
+ },
+ "C02-01": {
+  "vai": "DAN",
+  "ban": "C02-01_DAN_2.wav",
+  "diem": 1.0,
+  "giay": 3.69,
+  "loi": "Thế là họ lên đường. Ba ngày, hai đêm, và một lần đi nhầm xuống ao."
+ },
+ "C02-02": {
+  "vai": "VB",
+  "ban": "C02-02_VB_4.wav",
+  "diem": 0.846,
+  "giay": 0.94,
+  "loi": "Sắp tới nơi chưa?"
+ },
+ "C02-03": {
+  "vai": "MC",
+  "ban": "C02-03_MC_4.wav",
+  "diem": 1.0,
+  "giay": 0.56,
+  "loi": "Chưa đâu."
+ },
+ "C02-04": {
+  "vai": "VB",
+  "ban": "C02-04_VB_1.wav",
+  "diem": 1.0,
+  "giay": 0.79,
+  "loi": "Thế bây giờ?"
+ },
+ "C02-05": {
+  "vai": "MC",
+  "ban": "C02-05_MC_4.wav",
+  "diem": 1.0,
+  "giay": 0.64,
+  "loi": "Vẫn chưa!"
+ },
+ "C02-06": {
+  "vai": "DAN",
+  "ban": "C02-06_DAN_1.wav",
+  "diem": 0.957,
+  "giay": 5.31,
+  "loi": "Làng Cối Xay. Nhà cửa xinh xắn, giếng nước trong veo. Chỉ thiếu đúng một thứ: tiếng trẻ con."
+ },
+ "C02-07": {
+  "vai": "ME",
+  "ban": "C02-07_ME_1.wav",
+  "diem": 0.955,
+  "giay": 5.76,
+  "loi": "Các vị là thợ săn tiền thưởng? Ơn trời! Con trai tôi, thằng Tôm… nó mất tích ba đêm nay rồi."
+ },
+ "C02-08": {
+  "vai": "ME",
+  "ban": "C02-08_ME_1.wav",
+  "diem": 1.0,
+  "giay": 3.64,
+  "loi": "Tối hôm ấy tôi còn đắp chăn cho nó. Sáng ra… giường trống không."
+ },
+ "C02-09": {
+  "vai": "CC",
+  "ban": "C02-09_CC_1.wav",
+  "diem": 0.898,
+  "giay": 1.96,
+  "loi": "Thế cửa có bị phá không, thưa chị?"
+ },
+ "C02-10": {
+  "vai": "ME",
+  "ban": "C02-10_ME_1.wav",
+  "diem": 0.928,
+  "giay": 3.05,
+  "loi": "Không. Cửa vẫn cài then. Chẳng có dấu vết gì cả."
+ },
+ "C02-11": {
+  "vai": "CC",
+  "ban": "C02-11_CC_1.wav",
+  "diem": 0.92,
+  "giay": 4.39,
+  "loi": "Không phá cửa. Không giằng co. Không nhân chứng. Vậy thủ phạm chỉ có thể là…"
+ },
+ "C02-12": {
+  "vai": "CC",
+  "ban": "C02-12_CC_5.wav",
+  "diem": 0.824,
+  "giay": 1.03,
+  "loi": "Là ma! Có ma!"
+ },
+ "C02-13": {
+  "vai": "MC",
+  "ban": "C02-13_MC_1.wav",
+  "diem": 1.0,
+  "giay": 2.18,
+  "loi": "Xin lỗi chị. Đầu cậu ấy hay bị gió lùa."
+ },
+ "C02-14": {
+  "vai": "CC",
+  "ban": "C02-14_CC_6.wav",
+  "diem": 0.923,
+  "giay": 4.26,
+  "loi": "Khụ khụ. Để thủ lĩnh thiên tài khám nghiệm hiện trường. Smash, cậu đánh hơi xem nào!"
+ },
+ "C02-15": {
+  "vai": "VB",
+  "ban": "C02-15_VB_6.wav",
+  "diem": 1.0,
+  "giay": 1.27,
+  "loi": "Có mùi… phô mai."
+ },
+ "C02-16": {
+  "vai": "CC",
+  "ban": "C02-16_CC_6.wav",
+  "diem": 0.97,
+  "giay": 1.56,
+  "loi": "Phô mai? Cậu đói thì có!"
+ },
+ "C02-17": {
+  "vai": "VB",
+  "ban": "C02-17_VB_6.wav",
+  "diem": 1.0,
+  "giay": 3.2,
+  "loi": "Đói thì lúc nào tôi chẳng đói. Nhưng đây là mùi phô mai thật."
+ },
+ "C02-18": {
+  "vai": "MC",
+  "ban": "C02-18_MC_6.wav",
+  "diem": 1.0,
+  "giay": 2.72,
+  "loi": "Khoan, có dấu gì nhỏ xíu ở đây. Trông như… chân chuột."
+ },
+ "C02-19": {
+  "vai": "CC",
+  "ban": "C02-19_CC_6.wav",
+  "diem": 0.9,
+  "giay": 3.27,
+  "loi": "Làng quê thì có chuột là chuyện thường! Bỏ qua, bỏ qua!"
+ },
+ "C02-20": {
+  "vai": "DAN",
+  "ban": "C02-20_DAN_6.wav",
+  "diem": 0.938,
+  "giay": 4.57,
+  "loi": "Đấy. Manh mối quan trọng nhất của cả vụ án, vừa bị thủ lĩnh thiên tài gạt sang một bên."
+ },
+ "C02-21": {
+  "vai": "D1",
+  "ban": "C02-14_D1_1.wav",
+  "diem": 1.0,
+  "giay": 4.1,
+  "loi": "Không phải mỗi thằng Tôm đâu. Con bé nhà tôi cũng biến mất. Ngay đêm hôm sau."
+ },
+ "C02-22": {
+  "vai": "D2",
+  "ban": "C02-15_D2_1.wav",
+  "diem": 0.967,
+  "giay": 5.61,
+  "loi": "Cả hai đứa cháu của già. Rồi con bác thợ rèn. Con cô bán bánh…"
+ },
+ "C02-23": {
+  "vai": "TL",
+  "ban": "C02-16_TL_1.wav",
+  "diem": 1.0,
+  "giay": 4.5,
+  "loi": "Mười bảy đứa rồi. Không ai thấy gì, không ai nghe gì. Chỉ biết là… đều vào ban đêm."
+ },
+ "C02-24": {
+  "vai": "MC",
+  "ban": "C02-17_MC_1.wav",
+  "diem": 1.0,
+  "giay": 2.59,
+  "loi": "Mười bảy đứa? Vậy sao tờ giấy chỉ ghi có một?"
+ },
+ "C02-25": {
+  "vai": "TL",
+  "ban": "C02-18_TL_1.wav",
+  "diem": 1.0,
+  "giay": 2.97,
+  "loi": "À… thì… ghi nhiều quá, sợ các vị đòi thêm tiền."
+ },
+ "C02-26": {
+  "vai": "MC",
+  "ban": "C02-19_MC_1.wav",
+  "diem": 0.967,
+  "giay": 1.87,
+  "loi": "Làng mình có từng gây thù với ai không ạ?"
+ },
+ "C02-27": {
+  "vai": "TL",
+  "ban": "C02-20_TL_1.wav",
+  "diem": 0.978,
+  "giay": 3.7,
+  "loi": "Gây thù? Không! Làng này xưa nay ăn ở tử tế, chẳng nợ ai một xu!"
+ },
+ "C02-28": {
+  "vai": "MC",
+  "ban": "C02-21_MC_1.wav",
+  "diem": 1.0,
+  "giay": 2.72,
+  "loi": "Họ đang giấu chuyện gì đó. Tối nay mình ở lại canh."
+ },
+ "C02-29": {
+  "vai": "VB",
+  "ban": "C02-22_VB_1.wav",
+  "diem": 1.0,
+  "giay": 1.57,
+  "loi": "Canh? Canh gì? Canh sườn à?"
+ },
+ "C03-01": {
+  "vai": "DAN",
+  "ban": "C03-01_DAN_1.wav",
+  "diem": 0.953,
+  "giay": 5.2,
+  "loi": "Đêm xuống. Cả làng chìm vào giấc ngủ. Chỉ còn ba kẻ rình mò, và một cái dạ dày biết hát."
+ },
+ "C03-02": {
+  "vai": "MC",
+  "ban": "C03-02_MC_6.wav",
+  "diem": 0.918,
+  "giay": 3.29,
+  "loi": "Chia ca gác nhé. Spin canh trước, tôi canh giữa, Smash canh cuối."
+ },
+ "C03-03": {
+  "vai": "VB",
+  "ban": "C03-03_VB_6.wav",
+  "diem": 1.0,
+  "giay": 1.71,
+  "loi": "Canh cuối thì có được ăn khuya không?"
+ },
+ "C03-04": {
+  "vai": "MC",
+  "ban": "C03-04_MC_6.wav",
+  "diem": 1.0,
+  "giay": 0.95,
+  "loi": "Không có ăn khuya!"
+ },
+ "C03-05": {
+  "vai": "CC",
+  "ban": "C03-05_CC_7.wav",
+  "diem": 0.923,
+  "giay": 2.63,
+  "loi": "Suỵt! Trinh sát phải im lặng như bóng đêm."
+ },
+ "C03-06": {
+  "vai": "MC",
+  "ban": "C03-06_MC_6.wav",
+  "diem": 0.959,
+  "giay": 2.29,
+  "loi": "Thế cái cánh quạt của cậu đang kêu kẽo kẹt kìa."
+ },
+ "C03-07": {
+  "vai": "CC",
+  "ban": "C03-02_CC_1.wav",
+  "diem": 0.9,
+  "giay": 3.94,
+  "loi": "Nghe đây. Ám hiệu của nhóm là tiếng cú. Hễ nghe cú kêu là xông lên!"
+ },
+ "C03-08": {
+  "vai": "MC",
+  "ban": "C03-03_MC_2.wav",
+  "diem": 1.0,
+  "giay": 1.34,
+  "loi": "Ừ. Miễn là cậu đừng có…"
+ },
+ "C03-09": {
+  "vai": "CC",
+  "ban": "C03-04_CC_4.wav",
+  "diem": 0.917,
+  "giay": 0.94,
+  "loi": "Tất cả xông lên!"
+ },
+ "C03-10": {
+  "vai": "MC",
+  "ban": "C03-05_MC_1.wav",
+  "diem": 1.0,
+  "giay": 1.09,
+  "loi": "Đấy là con cú thật!"
+ },
+ "C03-11": {
+  "vai": "VB",
+  "ban": "C03-06_VB_1.wav",
+  "diem": 0.933,
+  "giay": 1.52,
+  "loi": "Chuột kìa. Chuột… đi đều bước?"
+ },
+ "C03-12": {
+  "vai": "MC",
+  "ban": "C03-07_MC_1.wav",
+  "diem": 1.0,
+  "giay": 2.92,
+  "loi": "Thằng bé đang ngủ! Có cái gì đó gọi nó đi. Bám theo!"
+ },
+ "C03-13": {
+  "vai": "CC",
+  "ban": "C03-08_CC_1.wav",
+  "diem": 0.947,
+  "giay": 1.99,
+  "loi": "Ta là cái cây. Ta là cái cây."
+ },
+ "C03-14": {
+  "vai": "VB",
+  "ban": "C03-09_VB_2.wav",
+  "diem": 1.0,
+  "giay": 1.73,
+  "loi": "Tôi là cái cây… đói bụng."
+ },
+ "C03-15": {
+  "vai": "MC",
+  "ban": "C03-10_MC_1.wav",
+  "diem": 1.0,
+  "giay": 1.1,
+  "loi": "Cây thì không biết nói!"
+ },
+ "C03-16": {
+  "vai": "DAN",
+  "ban": "C03-11_DAN_1.wav",
+  "diem": 0.983,
+  "giay": 4.87,
+  "loi": "Sâu trong rừng, có một cây cầu gỗ cũ kỹ. Và ở đó, chỉ cần một tiếng động… rất… nhỏ…"
+ },
+ "C03-17": {
+  "vai": "VB",
+  "ban": "C03-12_VB_1.wav",
+  "diem": 0.9,
+  "giay": 1.06,
+  "loi": "Ờ… Xin lỗi nhé."
+ },
+ "C03-18": {
+  "vai": "DAN",
+  "ban": "C03-13_DAN_1.wav",
+  "diem": 1.0,
+  "giay": 3.55,
+  "loi": "Cả đàn chuột quay đầu lại. Chỉ có đứa bé… vẫn bước đi."
+ },
+ "C04-01": {
+  "vai": "CC",
+  "ban": "C04-01_CC_1.wav",
+  "diem": 0.94,
+  "giay": 4.05,
+  "loi": "Chuột… mặc áo giáp. Cầm thìa. Cưỡi sóc. Tối nay ta ăn phải nấm gì thế?"
+ },
+ "C04-02": {
+  "vai": "CH",
+  "ban": "C04-02_CH_1.wav",
+  "diem": 1.0,
+  "giay": 3.2,
+  "loi": "Kẻ nào to gan, dám bám theo đoàn quân của ta!"
+ },
+ "C04-03": {
+  "vai": "CC",
+  "ban": "C04-03_CC_2.wav",
+  "diem": 1.0,
+  "giay": 1.15,
+  "loi": "Ôi… dễ thương quá."
+ },
+ "C04-04": {
+  "vai": "CH",
+  "ban": "C04-04_CH_1.wav",
+  "diem": 1.0,
+  "giay": 6.9,
+  "loi": "Ta không dễ thương! Ta là đại chỉ huy! Toàn quân, bắt ba tên khổng lồ! Con khỉ tóc bạc kia trước!"
+ },
+ "C04-05": {
+  "vai": "VB",
+  "ban": "C04-05_VB_4.wav",
+  "diem": 1.0,
+  "giay": 0.89,
+  "loi": "Con khỉ nào cơ?"
+ },
+ "C04-06": {
+  "vai": "CH",
+  "ban": "C04-06_CH_1.wav",
+  "diem": 0.889,
+  "giay": 0.79,
+  "loi": "Xung phong!"
+ },
+ "C04-07": {
+  "vai": "MC",
+  "ban": "C04-07_MC_1.wav",
+  "diem": 1.0,
+  "giay": 1.91,
+  "loi": "Spin! Cậu cuốn cả bọn tôi rồi!"
+ },
+ "C04-08": {
+  "vai": "CC",
+  "ban": "C04-08_CC_1.wav",
+  "diem": 1.0,
+  "giay": 1.44,
+  "loi": "Đấy gọi là… chiến thuật!"
+ },
+ "C04-09": {
+  "vai": "VB",
+  "ban": "C04-09_VB_6.wav",
+  "diem": 1.0,
+  "giay": 1.98,
+  "loi": "Con sóc này… trông béo tốt ghê."
+ },
+ "C04-10": {
+  "vai": "CH",
+  "ban": "C04-10_CH_6.wav",
+  "diem": 1.0,
+  "giay": 2.32,
+  "loi": "Này! Cấm ăn kỵ binh của ta!"
+ },
+ "C04-11": {
+  "vai": "MC",
+  "ban": "C04-09_MC_2.wav",
+  "diem": 1.0,
+  "giay": 1.28,
+  "loi": "Phanh! Phanh! Phanh ở đâu!"
+ },
+ "C04-12": {
+  "vai": "CC",
+  "ban": "C04-12_CC_6.wav",
+  "diem": 0.878,
+  "giay": 1.57,
+  "loi": "Đội hình tam giác! Tam giác!"
+ },
+ "C04-13": {
+  "vai": "MC",
+  "ban": "C04-13_MC_6.wav",
+  "diem": 1.0,
+  "giay": 1.1,
+  "loi": "Tam giác là cái gì?"
+ },
+ "C04-14": {
+  "vai": "VB",
+  "ban": "C04-14_VB_6.wav",
+  "diem": 0.947,
+  "giay": 0.8,
+  "loi": "Là bánh kẹp!"
+ },
+ "C04-15": {
+  "vai": "CH",
+  "ban": "C04-10_CH_1.wav",
+  "diem": 1.0,
+  "giay": 1.81,
+  "loi": "Vì gia đình! Tiến lên!"
+ },
+ "C04-16": {
+  "vai": "CH",
+  "ban": "C04-11_CH_1.wav",
+  "diem": 1.0,
+  "giay": 2.63,
+  "loi": "Mũ… mũ của ta… vỡ rồi…"
+ },
+ "C04-17": {
+  "vai": "CH",
+  "ban": "C04-12_CH_1.wav",
+  "diem": 0.9,
+  "giay": 1.26,
+  "loi": "Rút… rút quân!"
+ },
+ "C04-18": {
+  "vai": "CC",
+  "ban": "C04-13_CC_1.wav",
+  "diem": 1.0,
+  "giay": 3.0,
+  "loi": "Thắng rồi! Đúng như kế hoạch của thủ lĩnh thiên tài!"
+ },
+ "C04-19": {
+  "vai": "MC",
+  "ban": "C04-14_MC_1.wav",
+  "diem": 1.0,
+  "giay": 0.71,
+  "loi": "Kế hoạch nào?"
+ },
+ "C04-20": {
+  "vai": "VB",
+  "ban": "C04-15_VB_1.wav",
+  "diem": 1.0,
+  "giay": 2.05,
+  "loi": "Cái nắp nồi này… vẫn còn mùi súp."
+ },
+ "C04-21": {
+  "vai": "MC",
+  "ban": "C04-16_MC_1.wav",
+  "diem": 1.0,
+  "giay": 2.45,
+  "loi": "Mà này… hình như nó khóc. Hai người có thấy không?"
+ },
+ "C04-22": {
+  "vai": "CC",
+  "ban": "C04-17_CC_1.wav",
+  "diem": 0.93,
+  "giay": 1.76,
+  "loi": "Nhìn kìa! Dấu chân thằng bé!"
+ },
+ "C04-23": {
+  "vai": "MC",
+  "ban": "C04-18_MC_1.wav",
+  "diem": 0.95,
+  "giay": 1.37,
+  "loi": "Mau lên, trước khi mất dấu!"
+ },
+ "C05-01": {
+  "vai": "DAN",
+  "ban": "C05-01_DAN_1.wav",
+  "diem": 0.934,
+  "giay": 6.43,
+  "loi": "Sau màn sương là một tòa lâu đài cổ. Đổ nát. Phủ đầy dây leo. Và im lìm như thể đã bị cả thế giới bỏ quên."
+ },
+ "C05-02": {
+  "vai": "CC",
+  "ban": "C05-02_CC_1.wav",
+  "diem": 1.0,
+  "giay": 1.92,
+  "loi": "Được rồi. Smash, cậu vào trước đi."
+ },
+ "C05-03": {
+  "vai": "VB",
+  "ban": "C05-03_VB_1.wav",
+  "diem": 1.0,
+  "giay": 0.93,
+  "loi": "Sao lại là tôi?"
+ },
+ "C05-04": {
+  "vai": "CC",
+  "ban": "C05-04_CC_1.wav",
+  "diem": 0.968,
+  "giay": 2.37,
+  "loi": "Vì thủ lĩnh thì phải… chỉ huy từ phía sau."
+ },
+ "C05-05": {
+  "vai": "MC",
+  "ban": "C05-05_MC_1.wav",
+  "diem": 1.0,
+  "giay": 0.99,
+  "loi": "Tránh ra, để tôi."
+ },
+ "C05-06": {
+  "vai": "VB",
+  "ban": "C05-06_VB_1.wav",
+  "diem": 1.0,
+  "giay": 2.3,
+  "loi": "Kẹo. Bánh. Kem. Đùi gà. Tôi… chết rồi à?"
+ },
+ "C05-07": {
+  "vai": "CC",
+  "ban": "C05-07_CC_1.wav",
+  "diem": 0.913,
+  "giay": 1.89,
+  "loi": "Nếu là mơ… thì cấm ai gọi ta dậy."
+ },
+ "C05-08": {
+  "vai": "T1",
+  "ban": "C05-08_T1_1.wav",
+  "diem": 1.0,
+  "giay": 3.34,
+  "loi": "Em chào anh chị! Anh chị chơi ngựa gỗ không ạ?"
+ },
+ "C05-09": {
+  "vai": "MC",
+  "ban": "C05-09_MC_1.wav",
+  "diem": 1.0,
+  "giay": 1.54,
+  "loi": "Các em… không bị nhốt ở đây à?"
+ },
+ "C05-10": {
+  "vai": "T2",
+  "ban": "C05-10_T2_1.wav",
+  "diem": 1.0,
+  "giay": 3.68,
+  "loi": "Nhốt gì ạ? Ở đây ngày nào cũng có bánh kem mà!"
+ },
+ "C05-11": {
+  "vai": "MC",
+  "ban": "C05-11_MC_6.wav",
+  "diem": 1.0,
+  "giay": 1.28,
+  "loi": "Thế ai đưa các em đến đây?"
+ },
+ "C05-12": {
+  "vai": "T1",
+  "ban": "C05-12_T1_6.wav",
+  "diem": 1.0,
+  "giay": 5.69,
+  "loi": "Em nghe thấy tiếng sáo trong mơ. Hay ơi là hay! Mở mắt ra là thấy ngựa gỗ rồi."
+ },
+ "C05-13": {
+  "vai": "MC",
+  "ban": "C05-13_MC_6.wav",
+  "diem": 1.0,
+  "giay": 1.31,
+  "loi": "Các em không nhớ nhà sao?"
+ },
+ "C05-14": {
+  "vai": "T2",
+  "ban": "C05-14_T2_6.wav",
+  "diem": 1.0,
+  "giay": 4.32,
+  "loi": "Có ạ. Nhưng bác Sáo bảo, bố mẹ bận lắm, chưa đến đón được."
+ },
+ "C05-15": {
+  "vai": "VB",
+  "ban": "C05-15_VB_6.wav",
+  "diem": 1.0,
+  "giay": 3.68,
+  "loi": "Tôi xin tuyên bố… vụ án đã phá xong. Mình ở lại đây luôn đi."
+ },
+ "C05-16": {
+  "vai": "CC",
+  "ban": "C05-16_CC_6.wav",
+  "diem": 1.0,
+  "giay": 1.8,
+  "loi": "Nhổ ra! Biết đâu có độc!"
+ },
+ "C05-17": {
+  "vai": "VB",
+  "ban": "C05-17_VB_6.wav",
+  "diem": 1.0,
+  "giay": 2.1,
+  "loi": "Độc mà ngon thế này… thì tôi chịu."
+ },
+ "C05-18": {
+  "vai": "DAN",
+  "ban": "C05-11_DAN_1.wav",
+  "diem": 1.0,
+  "giay": 2.96,
+  "loi": "Trong một góc đại sảnh, có kẻ đang không vui chút nào."
+ },
+ "C05-19": {
+  "vai": "TO",
+  "ban": "C05-12_TO_1.wav",
+  "diem": 1.0,
+  "giay": 3.08,
+  "loi": "Mũ của cậu hỏng rồi à? Để tớ sửa cho."
+ },
+ "C05-20": {
+  "vai": "CH",
+  "ban": "C05-13_CH_1.wav",
+  "diem": 1.0,
+  "giay": 2.49,
+  "loi": "Không ai sửa được đâu. Nó vỡ rồi."
+ },
+ "C05-21": {
+  "vai": "TO",
+  "ban": "C05-14_TO_1.wav",
+  "diem": 1.0,
+  "giay": 6.45,
+  "loi": "Được mà! Mẹ tớ là thợ may đấy. Miếng này xanh, miếng này vàng… miếng này là túi áo tớ."
+ },
+ "C05-22": {
+  "vai": "TO",
+  "ban": "C05-15_TO_1.wav",
+  "diem": 1.0,
+  "giay": 2.11,
+  "loi": "Xong! Giờ nó còn đẹp hơn trước."
+ },
+ "C05-23": {
+  "vai": "CH",
+  "ban": "C05-16_CH_1.wav",
+  "diem": 1.0,
+  "giay": 3.25,
+  "loi": "Sao cậu… lại tốt với tớ? Tớ là chuột mà."
+ },
+ "C05-24": {
+  "vai": "TO",
+  "ban": "C05-17_TO_1.wav",
+  "diem": 1.0,
+  "giay": 2.05,
+  "loi": "Thì sao? Cậu là bạn tớ."
+ },
+ "C05-25": {
+  "vai": "CH",
+  "ban": "C05-25_CH_6.wav",
+  "diem": 0.984,
+  "giay": 3.29,
+  "loi": "Bạn… Lâu lắm rồi, không ai gọi tớ như thế."
+ },
+ "C05-26": {
+  "vai": "TO",
+  "ban": "C05-26_TO_6.wav",
+  "diem": 1.0,
+  "giay": 2.04,
+  "loi": "Thế mai mình chơi trốn tìm nhé!"
+ },
+ "C05-27": {
+  "vai": "CH",
+  "ban": "C05-27_CH_7.wav",
+  "diem": 1.0,
+  "giay": 1.33,
+  "loi": "Ừ. Mai nhé."
+ },
+ "C05-28": {
+  "vai": "MC",
+  "ban": "C05-18_MC_1.wav",
+  "diem": 0.971,
+  "giay": 2.7,
+  "loi": "Tóc đỏ rối, áo ngủ sọc xanh… Là Tôm! Tìm thấy rồi!"
+ },
+ "C05-29": {
+  "vai": "CC",
+  "ban": "C05-19_CC_1.wav",
+  "diem": 0.971,
+  "giay": 3.04,
+  "loi": "Tôm ơi! Mẹ cháu nhờ bọn chú đến đón. Về nhà thôi!"
+ },
+ "C05-30": {
+  "vai": "TO",
+  "ban": "C05-20_TO_5.wav",
+  "diem": 0.923,
+  "giay": 2.77,
+  "loi": "Về nhà ạ? Nhưng mà…"
+ },
+ "C06-01": {
+  "vai": "DAN",
+  "ban": "C06-01_DAN_1.wav",
+  "diem": 0.97,
+  "giay": 4.8,
+  "loi": "Từ trên cầu thang, một người đàn ông chậm rãi bước xuống. Trên tay là một cây sáo cũ kỹ."
+ },
+ "C06-02": {
+  "vai": "T1",
+  "ban": "C06-02_T1_1.wav",
+  "diem": 1.0,
+  "giay": 2.07,
+  "loi": "Bác Sáo! Bác Sáo xuống rồi!"
+ },
+ "C06-03": {
+  "vai": "CC",
+  "ban": "C06-03_CC_1.wav",
+  "diem": 0.93,
+  "giay": 1.89,
+  "loi": "Đứng lại! Tránh xa bọn trẻ ra!"
+ },
+ "C06-04": {
+  "vai": "T2",
+  "ban": "C06-04_T2_1.wav",
+  "diem": 1.0,
+  "giay": 1.11,
+  "loi": "Không được đánh bác ấy!"
+ },
+ "C06-05": {
+  "vai": "T1",
+  "ban": "C06-05_T1_1.wav",
+  "diem": 1.0,
+  "giay": 5.03,
+  "loi": "Bác ấy nấu cháo cho chúng em. Kể chuyện cho chúng em ngủ. Bác ấy tốt lắm!"
+ },
+ "C06-06": {
+  "vai": "TO",
+  "ban": "C06-06_TO_6.wav",
+  "diem": 1.0,
+  "giay": 2.25,
+  "loi": "Bác ấy còn dạy cháu thổi sáo nữa!"
+ },
+ "C06-07": {
+  "vai": "VB",
+  "ban": "C06-06_VB_1.wav",
+  "diem": 0.872,
+  "giay": 1.66,
+  "loi": "Ơ… thế ai mới là người xấu?"
+ },
+ "C06-08": {
+  "vai": "MC",
+  "ban": "C06-08_MC_6.wav",
+  "diem": 1.0,
+  "giay": 3.16,
+  "loi": "Khoan đã. Bọn trẻ thật sự quý ông ấy. Có gì đó không đúng."
+ },
+ "C06-09": {
+  "vai": "TS",
+  "ban": "C06-07_TS_1.wav",
+  "diem": 1.0,
+  "giay": 4.98,
+  "loi": "Đừng sợ, các con. Khách đường xa đến chơi thôi mà. Mời ngồi, bánh còn nóng."
+ },
+ "C06-10": {
+  "vai": "CC",
+  "ban": "C06-08_CC_1.wav",
+  "diem": 0.978,
+  "giay": 4.88,
+  "loi": "Cảm ơn bác. Nhưng dân làng treo thưởng tận ba trăm đồng vàng để tìm bọn trẻ. Nên chúng tôi…"
+ },
+ "C06-11": {
+  "vai": "TS",
+  "ban": "C06-09_TS_1.wav",
+  "diem": 0.882,
+  "giay": 1.27,
+  "loi": "Dân làng… treo thưởng?"
+ },
+ "C06-12": {
+  "vai": "TS",
+  "ban": "C06-10_TS_1.wav",
+  "diem": 1.0,
+  "giay": 3.11,
+  "loi": "Họ lại hứa trả tiền cơ à. Họ hứa… giỏi lắm."
+ },
+ "C06-13": {
+  "vai": "MC",
+  "ban": "C06-11_MC_1.wav",
+  "diem": 1.0,
+  "giay": 1.0,
+  "loi": "Bác… biết họ sao?"
+ },
+ "C06-14": {
+  "vai": "TS",
+  "ban": "C06-14_TS_6.wav",
+  "diem": 1.0,
+  "giay": 2.28,
+  "loi": "Biết chứ. Ta biết họ rõ hơn bất kỳ ai."
+ },
+ "C06-15": {
+  "vai": "TS",
+  "ban": "C06-12_TS_1.wav",
+  "diem": 1.0,
+  "giay": 2.96,
+  "loi": "Không đứa trẻ nào về làng đó cả. Không một đứa nào!"
+ },
+ "C07-01": {
+  "vai": "TS",
+  "ban": "C07-01_TS_1.wav",
+  "diem": 1.0,
+  "giay": 1.88,
+  "loi": "Các con, lùi lại phía sau ta."
+ },
+ "C07-02": {
+  "vai": "VB",
+  "ban": "C07-02_VB_1.wav",
+  "diem": 0.92,
+  "giay": 2.16,
+  "loi": "Nhạc kiểu gì mà nghe… đau cả răng!"
+ },
+ "C07-03": {
+  "vai": "MC",
+  "ban": "C07-03_MC_1.wav",
+  "diem": 1.0,
+  "giay": 4.44,
+  "loi": "Khoan. Nghe kỹ đi! Mỗi lần đổi giai điệu, ông ấy phải lấy hơi. Đó là khoảng trống!"
+ },
+ "C07-04": {
+  "vai": "MC",
+  "ban": "C07-04_MC_1.wav",
+  "diem": 0.912,
+  "giay": 2.5,
+  "loi": "Spin phá hơi! Smash ép từ xa! Tôi áp sát!"
+ },
+ "C07-05": {
+  "vai": "CC",
+  "ban": "C07-05_CC_1.wav",
+  "diem": 1.0,
+  "giay": 1.82,
+  "loi": "Lần đầu tiên ta được nghe một kế hoạch thật!"
+ },
+ "C07-06": {
+  "vai": "VB",
+  "ban": "C07-06_VB_6.wav",
+  "diem": 0.968,
+  "giay": 2.4,
+  "loi": "Nghe hay đấy. Xong việc có được ăn không?"
+ },
+ "C07-07": {
+  "vai": "MC",
+  "ban": "C07-07_MC_6.wav",
+  "diem": 1.0,
+  "giay": 2.0,
+  "loi": "Có! Ăn gì cũng được! Đánh đi!"
+ },
+ "C07-08": {
+  "vai": "VB",
+  "ban": "C07-08_VB_6.wav",
+  "diem": 1.0,
+  "giay": 1.56,
+  "loi": "Vậy thì… tôi nghiêm túc đây."
+ },
+ "C07-09": {
+  "vai": "MC",
+  "ban": "C07-06_MC_1.wav",
+  "diem": 1.0,
+  "giay": 0.58,
+  "loi": "Bây giờ!"
+ },
+ "C07-10": {
+  "vai": "CC",
+  "ban": "C07-07_CC_1.wav",
+  "diem": 1.0,
+  "giay": 0.81,
+  "loi": "Trúng rồi!"
+ },
+ "C07-11": {
+  "vai": "TO",
+  "ban": "C07-11_TO_6.wav",
+  "diem": 1.0,
+  "giay": 1.48,
+  "loi": "Đừng đánh nhau nữa mà!"
+ },
+ "C07-12": {
+  "vai": "TS",
+  "ban": "C07-08_TS_1.wav",
+  "diem": 0.98,
+  "giay": 3.89,
+  "loi": "Khá lắm. Nhưng ta đã thổi khúc này… từ trước khi các ngươi biết đi."
+ },
+ "C07-13": {
+  "vai": "MC",
+  "ban": "C07-09_MC_1.wav",
+  "diem": 1.0,
+  "giay": 0.98,
+  "loi": "Không… cử động… được…"
+ },
+ "C07-14": {
+  "vai": "CC",
+  "ban": "C07-10_CC_1.wav",
+  "diem": 0.894,
+  "giay": 1.72,
+  "loi": "Thủ lĩnh… đề nghị… nghỉ giải lao…"
+ },
+ "C07-15": {
+  "vai": "TS",
+  "ban": "C07-11_TS_1.wav",
+  "diem": 1.0,
+  "giay": 2.18,
+  "loi": "Đến giờ rồi. Các con, lại đây."
+ },
+ "C07-16": {
+  "vai": "MC",
+  "ban": "C07-12_MC_1.wav",
+  "diem": 0.944,
+  "giay": 1.32,
+  "loi": "Ông định… làm gì bọn trẻ?"
+ },
+ "C07-17": {
+  "vai": "TS",
+  "ban": "C07-13_TS_1.wav",
+  "diem": 1.0,
+  "giay": 2.36,
+  "loi": "Lấy lại… những gì họ đã lấy của ta."
+ },
+ "C08-01": {
+  "vai": "TS",
+  "ban": "C08-01_TS_1.wav",
+  "diem": 1.0,
+  "giay": 6.06,
+  "loi": "Nhiều năm trước, ta chỉ là một kẻ hát rong. Đi đến đâu, ta nhặt về những đứa trẻ không ai cần."
+ },
+ "C08-02": {
+  "vai": "TS",
+  "ban": "C08-02_TS_1.wav",
+  "diem": 1.0,
+  "giay": 3.77,
+  "loi": "Chúng ta nghèo lắm. Nhưng đêm nào lâu đài này cũng có tiếng cười."
+ },
+ "C08-03": {
+  "vai": "TT",
+  "ban": "C08-03_TT_6.wav",
+  "diem": 1.0,
+  "giay": 4.11,
+  "loi": "Nào, hôm nay nhà mình có súp khoai! Ai ăn hết bát thì được nghe kể chuyện."
+ },
+ "C08-04": {
+  "vai": "O1",
+  "ban": "C08-03_O1_1.wav",
+  "diem": 1.0,
+  "giay": 4.81,
+  "loi": "Bác ơi, lớn lên con sẽ làm đại tướng! Con sẽ bảo vệ cả nhà mình!"
+ },
+ "C08-05": {
+  "vai": "TT",
+  "ban": "C08-04_TT_1.wav",
+  "diem": 1.0,
+  "giay": 1.24,
+  "loi": "Vâng, thưa đại tướng."
+ },
+ "C08-06": {
+  "vai": "TS",
+  "ban": "C08-05_TS_1.wav",
+  "diem": 1.0,
+  "giay": 4.3,
+  "loi": "Rồi mùa đông năm ấy, bệnh dịch đến. Từng đứa, từng đứa một… ngã xuống."
+ },
+ "C08-07": {
+  "vai": "TS",
+  "ban": "C08-07_TS_6.wav",
+  "diem": 0.977,
+  "giay": 5.51,
+  "loi": "Ta bán hết mọi thứ. Áo khoác, giày, cả chiếc nhẫn của mẹ ta. Vẫn không đủ một thang thuốc."
+ },
+ "C08-08": {
+  "vai": "O1",
+  "ban": "C08-06_O1_1.wav",
+  "diem": 1.0,
+  "giay": 2.18,
+  "loi": "Bác ơi… con lạnh quá…"
+ },
+ "C08-09": {
+  "vai": "TT",
+  "ban": "C08-07_TT_1.wav",
+  "diem": 1.0,
+  "giay": 3.13,
+  "loi": "Ráng lên con. Bác sẽ kiếm được thuốc. Bác hứa."
+ },
+ "C08-10": {
+  "vai": "TS",
+  "ban": "C08-08_TS_1.wav",
+  "diem": 0.983,
+  "giay": 4.54,
+  "loi": "Đúng lúc đó, một ngôi làng bị nạn chuột hoành hành. Họ hứa trả thật nhiều tiền."
+ },
+ "C08-11": {
+  "vai": "TL",
+  "ban": "C08-09_TL_1.wav",
+  "diem": 1.0,
+  "giay": 2.92,
+  "loi": "Đuổi hết lũ chuột đi, bao nhiêu tiền làng cũng trả!"
+ },
+ "C08-12": {
+  "vai": "TS",
+  "ban": "C08-10_TS_1.wav",
+  "diem": 1.0,
+  "giay": 4.51,
+  "loi": "Ta đã làm được. Cả đàn chuột theo tiếng sáo của ta, rời khỏi làng."
+ },
+ "C08-13": {
+  "vai": "TT",
+  "ban": "C08-11_TT_1.wav",
+  "diem": 1.0,
+  "giay": 3.42,
+  "loi": "Thưa ông, việc xong rồi. Xin ông cho tôi lấy tiền mua thuốc."
+ },
+ "C08-14": {
+  "vai": "TL",
+  "ban": "C08-12_TL_1.wav",
+  "diem": 0.938,
+  "giay": 2.79,
+  "loi": "Tiền? Tiền nào nhỉ? Chuột đi rồi, làng đâu cần ông nữa."
+ },
+ "C08-15": {
+  "vai": "TT",
+  "ban": "C08-13_TT_1.wav",
+  "diem": 1.0,
+  "giay": 3.93,
+  "loi": "Tôi xin các người! Lũ trẻ đang chờ tôi! Chúng sắp chết rồi!"
+ },
+ "C08-16": {
+  "vai": "TS",
+  "ban": "C08-14_TS_1.wav",
+  "diem": 1.0,
+  "giay": 1.77,
+  "loi": "Không một cánh cửa nào mở ra."
+ },
+ "C08-17": {
+  "vai": "TS",
+  "ban": "C08-15_TS_1.wav",
+  "diem": 1.0,
+  "giay": 6.8,
+  "loi": "Khi ta về đến nơi, chúng chỉ còn thoi thóp. Và ta… chỉ còn một cây sáo, cùng một đàn chuột khỏe mạnh."
+ },
+ "C08-18": {
+  "vai": "TS",
+  "ban": "C08-16_TS_1.wav",
+  "diem": 0.943,
+  "giay": 4.61,
+  "loi": "Ta thổi khúc hoán đổi linh hồn. Gửi từng đứa… từng đứa một… vào cơ thể những con chuột."
+ },
+ "C08-19": {
+  "vai": "TS",
+  "ban": "C08-17_TS_1.wav",
+  "diem": 1.0,
+  "giay": 5.28,
+  "loi": "Ta giữ được linh hồn của chúng. Nhưng những thân thể bé nhỏ kia… không bao giờ tỉnh lại nữa."
+ },
+ "C08-20": {
+  "vai": "O1",
+  "ban": "C08-18_O1_1.wav",
+  "diem": 1.0,
+  "giay": 2.84,
+  "loi": "Bác ơi… sao tay con… bé thế này?"
+ },
+ "C08-21": {
+  "vai": "MC",
+  "ban": "C08-19_MC_1.wav",
+  "diem": 1.0,
+  "giay": 3.32,
+  "loi": "Vậy là… đội quân chuột ấy… chính là lũ trẻ mồ côi năm xưa."
+ },
+ "C09-01": {
+  "vai": "TS",
+  "ban": "C09-01_TS_1.wav",
+  "diem": 1.0,
+  "giay": 5.69,
+  "loi": "Bao năm nay ta tìm cách trả lại hình hài cho chúng. Chỉ có một con đường: hoán đổi thêm một lần nữa."
+ },
+ "C09-02": {
+  "vai": "TS",
+  "ban": "C09-02_TS_1.wav",
+  "diem": 1.0,
+  "giay": 3.34,
+  "loi": "Lần này, bằng chính con cái của những kẻ đã quay lưng."
+ },
+ "C09-03": {
+  "vai": "TO",
+  "ban": "C09-03_TO_1.wav",
+  "diem": 1.0,
+  "giay": 1.84,
+  "loi": "Bạn chuột ơi… tớ sợ."
+ },
+ "C09-04": {
+  "vai": "CH",
+  "ban": "C09-04_CH_1.wav",
+  "diem": 1.0,
+  "giay": 1.53,
+  "loi": "Là… là cậu sao?"
+ },
+ "C09-05": {
+  "vai": "DAN",
+  "ban": "C09-05_DAN_1.wav",
+  "diem": 0.902,
+  "giay": 4.14,
+  "loi": "Người được chọn để đổi lấy hình hài cho nó… chính là người bạn đã vá lại chiếc mũ."
+ },
+ "C09-06": {
+  "vai": "TS",
+  "ban": "C09-06_TS_1.wav",
+  "diem": 1.0,
+  "giay": 3.49,
+  "loi": "Con làm gì vậy? Tránh ra! Con sắp được làm người rồi mà!"
+ },
+ "C09-07": {
+  "vai": "CH",
+  "ban": "C09-07_CH_1.wav",
+  "diem": 1.0,
+  "giay": 6.67,
+  "loi": "Con muốn làm người. Con muốn lắm, bác ạ. Con muốn lớn lên. Muốn được cao bằng cái cửa sổ kia."
+ },
+ "C09-08": {
+  "vai": "CH",
+  "ban": "C09-08_CH_1.wav",
+  "diem": 1.0,
+  "giay": 7.32,
+  "loi": "Nhưng bạn ấy đã vá mũ cho con. Con không muốn bạn ấy phải sống trong cống. Phải sợ mùa đông… như chúng con."
+ },
+ "C09-09": {
+  "vai": "C2",
+  "ban": "C09-09_C2_1.wav",
+  "diem": 1.0,
+  "giay": 1.12,
+  "loi": "Con cũng không ạ."
+ },
+ "C09-10": {
+  "vai": "C3",
+  "ban": "C09-10_C3_1.wav",
+  "diem": 1.0,
+  "giay": 0.91,
+  "loi": "Cả con nữa."
+ },
+ "C09-11": {
+  "vai": "DAN",
+  "ban": "C09-11_DAN_1.wav",
+  "diem": 0.943,
+  "giay": 5.87,
+  "loi": "Từng con, từng con một, buông vũ khí. Cả quân đoàn từng liều mạng bảo vệ ông, giờ đứng chắn trước mặt ông."
+ },
+ "C09-12": {
+  "vai": "TS",
+  "ban": "C09-12_TS_1.wav",
+  "diem": 1.0,
+  "giay": 2.13,
+  "loi": "Ta làm tất cả… là vì các con…"
+ },
+ "C09-13": {
+  "vai": "CH",
+  "ban": "C09-13_CH_1.wav",
+  "diem": 1.0,
+  "giay": 3.4,
+  "loi": "Chúng con biết. Nên bác ơi… mình dừng lại thôi."
+ },
+ "C09-14": {
+  "vai": "CH",
+  "ban": "C09-14_CH_6.wav",
+  "diem": 1.0,
+  "giay": 4.07,
+  "loi": "Bác đừng khóc. Được ở với bác, làm chuột… cũng vui mà."
+ },
+ "C09-15": {
+  "vai": "TS",
+  "ban": "C09-15_TS_6.wav",
+  "diem": 0.974,
+  "giay": 4.02,
+  "loi": "Bác xin lỗi. Xin lỗi các con. Xin lỗi cả các cháu nữa."
+ },
+ "C09-16": {
+  "vai": "TO",
+  "ban": "C09-16_TO_6.wav",
+  "diem": 1.0,
+  "giay": 3.71,
+  "loi": "Cháu không giận bác đâu. Nhưng mà… cháu nhớ mẹ rồi."
+ },
+ "C09-17": {
+  "vai": "TS",
+  "ban": "C09-17_TS_6.wav",
+  "diem": 0.976,
+  "giay": 1.97,
+  "loi": "Ừ. Để bác đưa các cháu về nhà."
+ },
+ "C09-18": {
+  "vai": "MC",
+  "ban": "C09-14_MC_1.wav",
+  "diem": 1.0,
+  "giay": 1.25,
+  "loi": "Smash… cậu khóc à?"
+ },
+ "C09-19": {
+  "vai": "VB",
+  "ban": "C09-15_VB_1.wav",
+  "diem": 0.941,
+  "giay": 1.53,
+  "loi": "Không. Đây là… mồ hôi mắt."
+ },
+ "C09-20": {
+  "vai": "CC",
+  "ban": "C09-20_CC_6.wav",
+  "diem": 1.0,
+  "giay": 3.79,
+  "loi": "Sắp có ba trăm đồng vàng… mà sao tôi chẳng thấy vui tí nào."
+ },
+ "C10-01": {
+  "vai": "DAN",
+  "ban": "C10-01_DAN_1.wav",
+  "diem": 1.0,
+  "giay": 4.63,
+  "loi": "Sáng hôm sau, bọn trẻ trở về. Cùng một người thổi sáo. Và cả một quân đoàn chuột."
+ },
+ "C10-02": {
+  "vai": "TO",
+  "ban": "C10-02_TO_1.wav",
+  "diem": 1.0,
+  "giay": 0.89,
+  "loi": "Mẹ ơi!"
+ },
+ "C10-03": {
+  "vai": "ME",
+  "ban": "C10-03_ME_2.wav",
+  "diem": 1.0,
+  "giay": 1.55,
+  "loi": "Tôm! Con của mẹ!"
+ },
+ "C10-04": {
+  "vai": "TO",
+  "ban": "C10-04_TO_6.wav",
+  "diem": 1.0,
+  "giay": 3.82,
+  "loi": "Mẹ ơi, đây là bạn con. Bạn ấy là đại tướng đấy!"
+ },
+ "C10-05": {
+  "vai": "ME",
+  "ban": "C10-05_ME_6.wav",
+  "diem": 1.0,
+  "giay": 3.15,
+  "loi": "Chào… đại tướng. Cảm ơn cháu đã bảo vệ Tôm."
+ },
+ "C10-06": {
+  "vai": "CH",
+  "ban": "C10-06_CH_6.wav",
+  "diem": 1.0,
+  "giay": 1.71,
+  "loi": "Dạ… không có gì ạ."
+ },
+ "C10-07": {
+  "vai": "MC",
+  "ban": "C10-04_MC_1.wav",
+  "diem": 1.0,
+  "giay": 3.47,
+  "loi": "Ông trưởng làng. Giờ thì kể cho cả làng nghe chuyện mùa đông năm ấy đi."
+ },
+ "C10-08": {
+  "vai": "D2",
+  "ban": "C10-05_D2_1.wav",
+  "diem": 1.0,
+  "giay": 6.14,
+  "loi": "Đêm đó… già có nghe tiếng ông ấy gõ cửa. Già đã nằm im, giả vờ ngủ."
+ },
+ "C10-09": {
+  "vai": "TL",
+  "ban": "C10-06_TL_1.wav",
+  "diem": 1.0,
+  "giay": 6.07,
+  "loi": "Là lỗi của tôi. Món nợ năm xưa, cả gốc lẫn lãi… làng xin trả. Chỉ tiếc là… muộn quá rồi."
+ },
+ "C10-10": {
+  "vai": "D1",
+  "ban": "C10-10_D1_6.wav",
+  "diem": 1.0,
+  "giay": 2.55,
+  "loi": "Cả làng mình nợ ông ấy. Nợ cả lũ trẻ nữa."
+ },
+ "C10-11": {
+  "vai": "TS",
+  "ban": "C10-07_TS_1.wav",
+  "diem": 1.0,
+  "giay": 4.37,
+  "loi": "Muộn. Nhưng số tiền này… vẫn mua được một mùa đông ấm cho các con ta."
+ },
+ "C10-12": {
+  "vai": "CC",
+  "ban": "C10-08_CC_1.wav",
+  "diem": 1.0,
+  "giay": 2.2,
+  "loi": "Ba trăm đồng vàng! Anh em ơi, giàu rồi!"
+ },
+ "C10-13": {
+  "vai": "VB",
+  "ban": "C10-09_VB_2.wav",
+  "diem": 1.0,
+  "giay": 1.06,
+  "loi": "Ba trăm cái đùi gà…"
+ },
+ "C10-14": {
+  "vai": "CC",
+  "ban": "C10-10_CC_1.wav",
+  "diem": 0.966,
+  "giay": 3.17,
+  "loi": "Thủ lĩnh thiên tài… vừa có một quyết định. Cực kỳ… ngu ngốc."
+ },
+ "C10-15": {
+  "vai": "CC",
+  "ban": "C10-11_CC_1.wav",
+  "diem": 1.0,
+  "giay": 2.93,
+  "loi": "Cầm lấy đi bác. Tìm cho bọn nhỏ một cơ hội khác."
+ },
+ "C10-16": {
+  "vai": "TS",
+  "ban": "C10-16_TS_6.wav",
+  "diem": 1.0,
+  "giay": 3.55,
+  "loi": "Cậu cho thật sao? Đó là tất cả những gì các cậu có."
+ },
+ "C10-17": {
+  "vai": "CC",
+  "ban": "C10-17_CC_6.wav",
+  "diem": 0.966,
+  "giay": 4.93,
+  "loi": "Thủ lĩnh thiên tài không cần tiền. Thủ lĩnh thiên tài cần… thôi, bác cầm nhanh đi, kẻo tôi đổi ý!"
+ },
+ "C10-18": {
+  "vai": "MC",
+  "ban": "C10-12_MC_1.wav",
+  "diem": 1.0,
+  "giay": 1.62,
+  "loi": "Quyết định thông minh nhất đời cậu đấy."
+ },
+ "C10-19": {
+  "vai": "VB",
+  "ban": "C10-13_VB_1.wav",
+  "diem": 0.917,
+  "giay": 2.04,
+  "loi": "Tạm biệt nhé… ba trăm cái đùi gà."
+ },
+ "C10-20": {
+  "vai": "CC",
+  "ban": "C10-14_CC_1.wav",
+  "diem": 0.909,
+  "giay": 1.07,
+  "loi": "Thế là lại trắng tay."
+ },
+ "C10-21": {
+  "vai": "VB",
+  "ban": "C10-21_VB_6.wav",
+  "diem": 0.917,
+  "giay": 1.0,
+  "loi": "Lại súp nước lã."
+ },
+ "C10-22": {
+  "vai": "CH",
+  "ban": "C10-16_CH_1.wav",
+  "diem": 1.0,
+  "giay": 3.08,
+  "loi": "Đứng lại! Ba tên khổng lồ kia! Đứng lại!"
+ },
+ "C10-23": {
+  "vai": "CH",
+  "ban": "C10-17_CH_1.wav",
+  "diem": 1.0,
+  "giay": 3.63,
+  "loi": "Bọn tớ có một nhiệm vụ mới! Có hợp đồng đàng hoàng!"
+ },
+ "C10-24": {
+  "vai": "MC",
+  "ban": "C10-18_MC_1.wav",
+  "diem": 1.0,
+  "giay": 5.48,
+  "loi": "Nhiệm vụ mới. Tìm phương pháp giúp những đứa trẻ mồ côi trở lại thành người… mà không phải hy sinh bất kỳ ai."
+ },
+ "C10-25": {
+  "vai": "CC",
+  "ban": "C10-19_CC_5.wav",
+  "diem": 0.955,
+  "giay": 1.56,
+  "loi": "Thế còn… tiền thưởng thì sao?"
+ },
+ "C10-26": {
+  "vai": "CH",
+  "ban": "C10-20_CH_1.wav",
+  "diem": 1.0,
+  "giay": 2.54,
+  "loi": "Ba miếng phô mai! Loại ngon hẳn hoi!"
+ },
+ "C10-27": {
+  "vai": "VB",
+  "ban": "C10-21_VB_5.wav",
+  "diem": 1.0,
+  "giay": 0.45,
+  "loi": "Tôi nhận!"
+ },
+ "C10-28": {
+  "vai": "VB",
+  "ban": "C10-22_VB_1.wav",
+  "diem": 1.0,
+  "giay": 1.32,
+  "loi": "Ngon. Coi như tạm ứng."
+ },
+ "C10-29": {
+  "vai": "CC",
+  "ban": "C10-23_CC_1.wav",
+  "diem": 1.0,
+  "giay": 0.52,
+  "loi": "Smash!"
+ },
+ "C10-30": {
+  "vai": "MC",
+  "ban": "C10-24_MC_1.wav",
+  "diem": 1.0,
+  "giay": 0.61,
+  "loi": "Smash!"
+ },
+ "C10-31": {
+  "vai": "DAN",
+  "ban": "C10-25_DAN_1.wav",
+  "diem": 0.949,
+  "giay": 5.32,
+  "loi": "Và thế là, ba thợ săn nghèo nhất vương quốc lại lên đường. Phía sau họ… là cả một quân đoàn."
+ },
+ "C10-32": {
+  "vai": "DAN",
+  "ban": "C10-26_DAN_1.wav",
+  "diem": 0.98,
+  "giay": 3.96,
+  "loi": "Còn bạn, nếu nghe ai đó nói rằng, quá đơn giản… thì hãy cẩn thận nhé."
+ }
+}

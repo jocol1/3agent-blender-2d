@@ -1,0 +1,50 @@
+{
+  "C": {
+    "name": "Chong Chóng",
+    "ref_audio": "Chong-chong.wav",
+    "ref_text": "Mô chi ơi, dưới đấy còn chỗ không? Vợt Bạc ơi, cho tớ xin một viên đá!",
+    "model": "k2-fsa/OmniVoice",
+    "language": "vi",
+    "source": "Giọng trẻ em tổng hợp bằng AI"
+  },
+  "V": {
+    "name": "Vợt Bạc",
+    "ref_audio": "Vot-bac.wav",
+    "ref_text": "Muộn rồi. Cậu uống trà ấm không? Đừng! Lần trước cậu thử, cả cái rèm cửa bay sang nhà hàng xóm.",
+    "model": "k2-fsa/OmniVoice",
+    "language": "vi",
+    "source": "Giọng trẻ em tổng hợp bằng AI"
+  },
+  "M": {
+    "name": "Mochi",
+    "ref_audio": "Mochi.wav",
+    "ref_text": "Còn ạ! Nhưng anh phải tháo mũ ra. Anh ơi, sao ngoài đường cứ rung rinh thế?",
+    "model": "k2-fsa/OmniVoice",
+    "language": "vi",
+    "source": "Giọng trẻ em tổng hợp bằng AI"
+  },
+  "T": {
+    "name": "Bé trai",
+    "ref_audio": "Be-trai.wav",
+    "ref_text": "Mô chi ơi, dưới đấy còn chỗ không? Vợt Bạc ơi, cho tớ xin một viên đá!",
+    "model": "k2-fsa/OmniVoice",
+    "language": "vi",
+    "source": "Giọng trẻ em tổng hợp bằng AI"
+  },
+  "N": {
+    "name": "Bé gái",
+    "ref_audio": "Be-gai.wav",
+    "ref_text": "Còn ạ! Nhưng anh phải tháo mũ ra. Anh ơi, sao ngoài đường cứ rung rinh thế?",
+    "model": "k2-fsa/OmniVoice",
+    "language": "vi",
+    "source": "Giọng trẻ em tổng hợp bằng AI"
+  },
+  "B": {
+    "name": "Bạn nhỏ",
+    "ref_audio": "Ban-nho.wav",
+    "ref_text": "Muộn rồi. Cậu uống trà ấm không? Đừng! Lần trước cậu thử, cả cái rèm cửa bay sang nhà hàng xóm.",
+    "model": "k2-fsa/OmniVoice",
+    "language": "vi",
+    "source": "Giọng trẻ em tổng hợp bằng AI"
+  }
+}
